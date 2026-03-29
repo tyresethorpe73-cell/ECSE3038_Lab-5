@@ -7,7 +7,7 @@
 const char* ssid = "MonaConnect";
 const char* password = "";
 
-// ---------------- API ----------------
+//  API 
 const char* serverName = "https://ecse3038-lab5-tester-2026.onrender.com/api/sensor";
 const char* apiKey = "Gracy#6368";
 
@@ -20,7 +20,7 @@ DHT dht(DHTPIN, DHTTYPE);
 unsigned long lastTime = 0;
 unsigned long interval = 3000;
 
-// ---------------- SETUP ----------------
+// SETUP 
 void setup() {
   Serial.begin(115200);
 
